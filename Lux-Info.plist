@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>So you can talk to Lux instead of typing. It only listens after you tap the microphone.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>So Lux can turn what you say into a question about your home.</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Urbanist.ttf</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+</dict>
+</plist>
