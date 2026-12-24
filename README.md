@@ -1,6 +1,6 @@
 # Lux
 
-Designed and programmed by Michael Sanchez.
+Designed and programmed by Michael Sanchez for Revolut.
 
 An iPhone app for a high-end smart home, made for a UI/UX case study. It's written in SwiftUI and runs on a sample home, so there's nothing to connect or sign in to.
 
